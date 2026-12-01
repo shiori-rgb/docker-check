@@ -20,6 +20,7 @@ public class Main {
                 + "<h1>GitHubとDockerの確認課題</h1>"
                 + "<p>Javaプログラムから表示しています</p>"
                 + "<p>2回目のコミットで追加しました</p>"
+                + "<p>3回目のコミットで追加しました</p>"
                 + "</body>"
                 + "</html>";
         byte[] responseBytes = html.getBytes("UTF-8");
